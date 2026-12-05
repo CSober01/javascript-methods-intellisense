@@ -1,0 +1,60 @@
+{
+  "name": "javascript-methods-intellisense",
+  "displayName": "JavaScript Methods IntelliSense",
+  "description": "Type-aware JavaScript and TypeScript method suggestions with bilingual snippets. / แนะนำเมธอด JavaScript และ TypeScript ตามชนิดข้อมูล พร้อม Snippets สองภาษา",
+  "version": "0.3.4",
+  "publisher": "sea-tools",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "JavaScript Methods IntelliSense",
+      "properties": {
+        "jsMethodsIntelliSense.enableMethodIntelliSense": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable method IntelliSense suggestions. / เปิดหรือปิดคำแนะนำเมธอด"
+        },
+        "jsMethodsIntelliSense.enableSnippets": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable the snippet collection. / เปิดหรือปิดชุด Snippets"
+        },
+        "jsMethodsIntelliSense.enableTypeFiltering": {
+          "type": "boolean",
+          "default": true,
+          "description": "Filter method suggestions using inferred receiver types. / กรองคำแนะนำเมธอดตามชนิดข้อมูลที่ตรวจจับได้"
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "jsMethodsIntelliSense.openControls",
+        "title": "JavaScript Methods IntelliSense: Open Controls"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}
