@@ -1,0 +1,801 @@
+{
+  "sourceOriginal": {
+    "map": {
+      "prefix": ".map",
+      "body": [
+        ".map((${1:item}) => ${2:expression})"
+      ],
+      "description": "Transform array elements\nแปลงข้อมูลแต่ละรายการใน Array"
+    },
+    "filter": {
+      "prefix": [
+        ".filter",
+        ".fl"
+      ],
+      "body": [
+        ".filter((${1:item}) => ${2:condition})"
+      ],
+      "description": "Filter array elements\nกรองรายการใน Array ตามเงื่อนไข"
+    },
+    "reduce": {
+      "prefix": [
+        ".reduce",
+        ".rd"
+      ],
+      "body": [
+        ".reduce((${2:acc}, ${1:cur}) => ${3:acc} + ${1:cur}, ${4:0})"
+      ],
+      "description": "Reduce array to a single value\nรวมค่าใน Array ให้เป็นค่าเดียว"
+    },
+    "find": {
+      "prefix": [
+        ".find",
+        ".fd"
+      ],
+      "body": [
+        ".find((${1:item}) => ${2:condition})"
+      ],
+      "description": "Find first matching element\nค้นหารายการแรกที่ตรงตามเงื่อนไข"
+    },
+    "findIndex": {
+      "prefix": [
+        ".findIndex",
+        ".fi"
+      ],
+      "body": [
+        ".findIndex((${1:item}) => ${2:condition})"
+      ],
+      "description": "Find index of first matching element\nค้นหาตำแหน่งของรายการแรกที่ตรงตามเงื่อนไข"
+    },
+    "some": {
+      "prefix": [
+        ".some",
+        ".sm"
+      ],
+      "body": [
+        ".some((${1:item}) => ${2:condition})"
+      ],
+      "description": "Check if at least one element matches\nตรวจสอบว่ามีอย่างน้อยหนึ่งรายการตรงตามเงื่อนไขหรือไม่"
+    },
+    "every": {
+      "prefix": [
+        ".every",
+        ".ev"
+      ],
+      "body": [
+        ".every((${1:item}) => ${2:condition})"
+      ],
+      "description": "Check if all elements match\nตรวจสอบว่าทุกรายการตรงตามเงื่อนไขหรือไม่"
+    },
+    "sort": {
+      "prefix": [
+        ".sort",
+        ".st"
+      ],
+      "body": [
+        ".sort((a, b) => a - b)"
+      ],
+      "description": "Sort numbers ascending\nเรียงลำดับรายการใน Array"
+    },
+    "reverse": {
+      "prefix": [
+        ".reverse",
+        ".rv"
+      ],
+      "body": [
+        ".reverse()"
+      ],
+      "description": "Reverse array order\nกลับลำดับรายการใน Array"
+    },
+    "slice": {
+      "prefix": [
+        ".slice",
+        ".sl"
+      ],
+      "body": [
+        ".slice(${1:start}, ${2:end})"
+      ],
+      "description": "Extract array elements\nดึงบางส่วนของ Array"
+    },
+    "splice": {
+      "prefix": [
+        ".splice",
+        ".sp"
+      ],
+      "body": [
+        ".splice(${1:start}, ${2:deleteCount})"
+      ],
+      "description": "Add or remove array elements\nเพิ่มหรือลบรายการใน Array"
+    },
+    "split": {
+      "prefix": [
+        ".split",
+        ".spt"
+      ],
+      "body": [
+        ".split(\"${1:separator}\")"
+      ],
+      "description": "Split a string into an array\nแบ่ง String ออกเป็น Array"
+    },
+    "includes": {
+      "prefix": [
+        ".includes",
+        ".ic"
+      ],
+      "body": [
+        ".includes(${1:value})"
+      ],
+      "description": "Check if array contains value\nตรวจสอบว่ามีค่าที่ระบุอยู่หรือไม่"
+    },
+    "indexOf": {
+      "prefix": [
+        ".indexOf",
+        ".io"
+      ],
+      "body": [
+        ".indexOf(${1:value})"
+      ],
+      "description": "Find element index\nค้นหาตำแหน่งของค่าที่ระบุ"
+    },
+    "lastIndexOf": {
+      "prefix": [
+        ".lastIndexOf",
+        ".lio"
+      ],
+      "body": [
+        ".lastIndexOf(${1:value})"
+      ],
+      "description": "Find last matching index\nค้นหาตำแหน่งสุดท้ายของค่าที่ระบุ"
+    },
+    "join": {
+      "prefix": [
+        ".join",
+        ".jn"
+      ],
+      "body": [
+        ".join(${1:separator})"
+      ],
+      "description": "Convert array to string\nรวมรายการใน Array เป็น String"
+    },
+    "concat": {
+      "prefix": [
+        ".concat",
+        ".cc"
+      ],
+      "body": [
+        ".concat(${1:array})"
+      ],
+      "description": "Combine arrays\nรวม Array เข้าด้วยกัน"
+    },
+    "flat": {
+      "prefix": [
+        ".flat",
+        ".ft"
+      ],
+      "body": [
+        ".flat(${1:depth})"
+      ],
+      "description": "Flatten nested arrays\nคลี่ Array ที่ซ้อนกัน"
+    },
+    "flatMap": {
+      "prefix": [
+        ".flatMap",
+        ".fm"
+      ],
+      "body": [
+        ".flatMap((${1:item}) => ${2:expression})"
+      ],
+      "description": "Map and flatten array\nแปลงรายการและคลี่ Array หนึ่งระดับ"
+    },
+    "push": {
+      "prefix": [
+        ".push",
+        ".ps"
+      ],
+      "body": [
+        ".push(${1:value})"
+      ],
+      "description": "Add element to end\nเพิ่มรายการต่อท้าย Array"
+    },
+    "pop": {
+      "prefix": [
+        ".pop",
+        ".pp"
+      ],
+      "body": [
+        ".pop()"
+      ],
+      "description": "Remove last element\nลบรายการสุดท้ายของ Array"
+    },
+    "shift": {
+      "prefix": [
+        ".shift",
+        ".sh"
+      ],
+      "body": [
+        ".shift()"
+      ],
+      "description": "Remove first element\nลบรายการแรกของ Array"
+    },
+    "unshift": {
+      "prefix": [
+        ".unshift",
+        ".ush"
+      ],
+      "body": [
+        ".unshift(${1:value})"
+      ],
+      "description": "Add element to beginning\nเพิ่มรายการไว้ด้านหน้า Array"
+    },
+    "at": {
+      "prefix": [
+        ".at"
+      ],
+      "body": [
+        ".at(${1:-1})"
+      ],
+      "description": "Access element by index\nเข้าถึงรายการตามตำแหน่ง"
+    },
+    "Object.keys": {
+      "prefix": "Object.keys",
+      "body": [
+        "Object.keys(${1:object})"
+      ],
+      "description": "Get object keys\nดึงชื่อ Property ของ Object"
+    },
+    "Object.values": {
+      "prefix": "Object.values",
+      "body": [
+        "Object.values(${1:object})"
+      ],
+      "description": "Get object values\nดึงค่าของ Property ใน Object"
+    },
+    "Object.entries": {
+      "prefix": "Object.entries",
+      "body": [
+        "Object.entries(${1:object})"
+      ],
+      "description": "Get object entries\nดึงคู่ Key และ Value ของ Object"
+    },
+    "Object.fromEntries": {
+      "prefix": "Object.fromEntries",
+      "body": [
+        "Object.fromEntries(${1:entries})"
+      ],
+      "description": "Convert entries to object\nแปลงรายการ Entry ให้เป็น Object"
+    },
+    "Object.assign": {
+      "prefix": "Object.assign",
+      "body": [
+        "Object.assign(${1:target}, ${2:source})"
+      ],
+      "description": "Copy object properties\nคัดลอก Property ไปยัง Object เป้าหมาย"
+    },
+    "Object.hasOwn": {
+      "prefix": "Object.hasOwn",
+      "body": [
+        "Object.hasOwn(${1:object}, ${2:property})"
+      ],
+      "description": "Check own property\nตรวจสอบว่า Object มี Property ของตัวเองหรือไม่"
+    },
+    "parseInt": {
+      "prefix": "parseInt",
+      "body": [
+        "parseInt(${1:value}, 10)"
+      ],
+      "description": "Convert string to integer\nแปลง String เป็นจำนวนเต็ม"
+    },
+    "parseFloat": {
+      "prefix": "parseFloat",
+      "body": [
+        "parseFloat(${1:value})"
+      ],
+      "description": "Convert string to decimal\nแปลง String เป็นเลขทศนิยม"
+    },
+    "Number.isInteger": {
+      "prefix": "Number.isInteger",
+      "body": [
+        "Number.isInteger(${1:value})"
+      ],
+      "description": "Check integer\nตรวจสอบว่าเป็นจำนวนเต็มหรือไม่"
+    },
+    "Number.isNaN": {
+      "prefix": "Number.isNaN",
+      "body": [
+        "Number.isNaN(${1:value})"
+      ],
+      "description": "Check NaN\nตรวจสอบว่าเป็น NaN หรือไม่"
+    },
+    "Math.round": {
+      "prefix": "Math.round",
+      "body": [
+        "Math.round(${1:number})"
+      ],
+      "description": "Round number\nปัดเศษเป็นจำนวนเต็มที่ใกล้ที่สุด"
+    },
+    "Math.floor": {
+      "prefix": "Math.floor",
+      "body": [
+        "Math.floor(${1:number})"
+      ],
+      "description": "Round down\nปัดเศษลง"
+    },
+    "Math.ceil": {
+      "prefix": "Math.ceil",
+      "body": [
+        "Math.ceil(${1:number})"
+      ],
+      "description": "Round up\nปัดเศษขึ้น"
+    },
+    "Math.random": {
+      "prefix": "Math.random",
+      "body": [
+        "Math.random()"
+      ],
+      "description": "Generate random number\nสร้างตัวเลขสุ่ม"
+    },
+    "Math.max": {
+      "prefix": "Math.max",
+      "body": [
+        "Math.max(${1:a}, ${2:b})"
+      ],
+      "description": "Get maximum number\nหาค่าสูงสุด"
+    },
+    "Math.min": {
+      "prefix": "Math.min",
+      "body": [
+        "Math.min(${1:a}, ${2:b})"
+      ],
+      "description": "Get minimum number\nหาค่าต่ำสุด"
+    },
+    "Math.abs": {
+      "prefix": "Math.abs",
+      "body": [
+        "Math.abs(${1:number})"
+      ],
+      "description": "Get absolute value\nหาค่าสัมบูรณ์"
+    },
+    "Date.now": {
+      "prefix": "Date.now",
+      "body": [
+        "Date.now()"
+      ],
+      "description": "Get current timestamp\nรับ Timestamp ปัจจุบัน"
+    },
+    "toISOString": {
+      "prefix": "toISOString",
+      "body": [
+        "toISOString()"
+      ],
+      "description": "Convert date to ISO string\nแปลงวันที่เป็น ISO String"
+    },
+    "JSON.parse": {
+      "prefix": "JSON.parse",
+      "body": [
+        "JSON.parse(${1:text})"
+      ],
+      "description": "Parse JSON string\nแปลง JSON String เป็น JavaScript Value"
+    },
+    "JSON.stringify": {
+      "prefix": "JSON.stringify",
+      "body": [
+        "JSON.stringify(${1:data}, null, 2)"
+      ],
+      "description": "Convert object to JSON string\nแปลง JavaScript Value เป็น JSON String"
+    },
+    "then": {
+      "prefix": "then",
+      "body": [
+        "then((${1:result}) => {",
+        "\t${2}",
+        "})"
+      ],
+      "description": "Handle promise result\nจัดการค่าที่ Promise ส่งกลับเมื่อสำเร็จ"
+    },
+    "catch": {
+      "prefix": "catch",
+      "body": [
+        "catch((${1:error}) => {",
+        "\t${2}",
+        "})"
+      ],
+      "description": "Handle promise error\nจัดการข้อผิดพลาดของ Promise"
+    },
+    "finally": {
+      "prefix": "finally",
+      "body": [
+        "finally(() => {",
+        "\t${1}",
+        "})"
+      ],
+      "description": "Run after promise settles\nทำงานหลัง Promise เสร็จสิ้นไม่ว่าผลจะเป็นอย่างไร"
+    },
+    "Promise.all": {
+      "prefix": "Promise.all",
+      "body": [
+        "Promise.all([${1:promise1}, ${2:promise2}])"
+      ],
+      "description": "Wait for all promises\nรอให้ Promise ทั้งหมดทำงานเสร็จ"
+    },
+    "Promise.allSettled": {
+      "prefix": "Promise.allSettled",
+      "body": [
+        "Promise.allSettled([${1:promise1}, ${2:promise2}])"
+      ],
+      "description": "Wait for all promises to settle\nรอให้ Promise ทั้งหมดสิ้นสุดสถานะ"
+    },
+    "Promise.race": {
+      "prefix": "Promise.race",
+      "body": [
+        "Promise.race([${1:promise1}, ${2:promise2}])"
+      ],
+      "description": "Return first settled promise\nรับผลจาก Promise ตัวแรกที่สิ้นสุด"
+    },
+    "async": {
+      "prefix": "async",
+      "body": [
+        "async function ${1:functionName}(${2:params}) {",
+        "\t${3}",
+        "}"
+      ],
+      "description": "Create async function\nสร้าง Async Function"
+    },
+    "await": {
+      "prefix": "await",
+      "body": [
+        "await ${1:promise}"
+      ],
+      "description": "Wait for promise\nรอผลลัพธ์จาก Promise"
+    },
+    "trycatch": {
+      "prefix": "trycatch",
+      "body": [
+        "try {",
+        "\t${1}",
+        "} catch (error) {",
+        "\tconsole.error(error);",
+        "}"
+      ],
+      "description": "Try catch error handling\nจัดการข้อผิดพลาดด้วย try/catch"
+    },
+    "arrow function": {
+      "prefix": [
+        "fnar",
+        "functionArrow"
+      ],
+      "body": [
+        "const ${1:name} = (${2:params}) => ${3:Expression};"
+      ],
+      "description": "Create arrow function\nสร้าง Arrow Function"
+    },
+    "return": {
+      "prefix": "return",
+      "body": [
+        "return ${1:value};"
+      ],
+      "description": "Return value\nส่งค่ากลับจาก Function"
+    },
+    "if": {
+      "prefix": "if",
+      "body": [
+        "if (${1:condition}) {",
+        "\t${2}",
+        "}"
+      ],
+      "description": "If condition\nตรวจสอบเงื่อนไขด้วย if"
+    },
+    "ifelse": {
+      "prefix": "ifelse",
+      "body": [
+        "if (${1:condition}) {",
+        "\t${2}",
+        "} else {",
+        "\t${3}",
+        "}"
+      ],
+      "description": "If else condition\nตรวจสอบเงื่อนไขด้วย if/else"
+    },
+    "switch": {
+      "prefix": "switch",
+      "body": [
+        "switch (${1:value}) {",
+        "\tcase ${2:condition}:",
+        "\t\t${3}",
+        "\t\tbreak;",
+        "\tdefault:",
+        "\t\t${4}",
+        "}"
+      ],
+      "description": "Switch statement\nเลือกทำงานตามค่าใน switch"
+    },
+    "ternary": {
+      "prefix": "ternary",
+      "body": [
+        "${1:condition} ? ${2:trueValue} : ${3:falseValue}"
+      ],
+      "description": "Ternary conditional expression\nตรวจสอบเงื่อนไขด้วย Ternary Operator"
+    },
+    "for": {
+      "prefix": "for",
+      "body": [
+        "for (let ${1:i} = 0; ${1:i} < ${2:length}; ${1:i}++) {",
+        "\t${3}",
+        "}"
+      ],
+      "description": "For loop\nวนลูปด้วย for"
+    },
+    "while": {
+      "prefix": "while",
+      "body": [
+        "while (${1:condition}) {",
+        "\t${2}",
+        "}"
+      ],
+      "description": "While loop\nวนลูปด้วย while"
+    },
+    "querySelector": {
+      "prefix": "querySelector",
+      "body": [
+        "querySelector('${1:selector}')"
+      ],
+      "description": "Select first DOM element\nเลือก Element แรกที่ตรงกับ CSS Selector"
+    },
+    "querySelectorAll": {
+      "prefix": "querySelectorAll",
+      "body": [
+        "querySelectorAll('${1:selector}')"
+      ],
+      "description": "Select all matching DOM elements\nเลือก Element ทั้งหมดที่ตรงกับ CSS Selector"
+    },
+    "addEventListener": {
+      "prefix": "addEventListener",
+      "body": [
+        "addEventListener('${1:click}', (event) => {",
+        "\t${2}",
+        "})"
+      ],
+      "description": "Add DOM event listener\nเพิ่มตัวรับฟัง Event"
+    },
+    "preventDefault": {
+      "prefix": "preventDefault",
+      "body": [
+        "preventDefault()"
+      ],
+      "description": "Prevent default event behavior\nยกเลิกพฤติกรรมเริ่มต้นของ Event"
+    },
+    "Console Log Selected Text": {
+      "prefix": "clgs",
+      "body": [
+        "console.log(${TM_SELECTED_TEXT/^(.+);$/$1/});"
+      ],
+      "description": "Wrap selected text with console.log\nครอบข้อความที่เลือกด้วย console.log"
+    }
+  },
+  "sourceXabikos": {
+    "xabikos.import": {
+      "prefix": "imp",
+      "body": "import ${2:moduleName} from '${1:module}';$0",
+      "description": "Imports entire module statement in ES6 syntax\nนำเข้า Module แบบ Default Import"
+    },
+    "xabikos.importNoModuleName": {
+      "prefix": "imn",
+      "body": "import '${1:module}';$0",
+      "description": "Imports entire module in ES6 syntax without module name\nนำเข้า Module โดยไม่ระบุชื่อตัวแปร"
+    },
+    "xabikos.importDestructing": {
+      "prefix": "imd",
+      "body": "import { $2 } from '${1:module}';$0",
+      "description": "Imports only a portion of the module in ES6 syntax\nนำเข้าเฉพาะสมาชิกที่ต้องการจาก Module"
+    },
+    "xabikos.importEverything": {
+      "prefix": "ime",
+      "body": "import * as ${2:alias} from '${1:module}';$0",
+      "description": "Imports everything as alias from the module in ES6 syntax\nนำเข้าสมาชิกทั้งหมดโดยตั้งชื่อ Alias"
+    },
+    "xabikos.importAs": {
+      "prefix": "ima",
+      "body": "import { ${2:originalName} as ${3:alias} } from '${1:module}';$0",
+      "description": "Imports a specific portion of the module by assigning a local alias in ES6 syntax\nนำเข้าสมาชิกพร้อมกำหนดชื่อ Alias"
+    },
+    "xabikos.require": {
+      "prefix": "rqr",
+      "body": "require('${1:package}');",
+      "description": "Require a package\nเรียกใช้ Package ด้วย require"
+    },
+    "xabikos.requireToConst": {
+      "prefix": "req",
+      "body": "const ${1:packageName} = require('${1:package}');$0",
+      "description": "Require a package to const\nเรียกใช้ Package และเก็บไว้ในตัวแปร const"
+    },
+    "xabikos.moduleExports": {
+      "prefix": "mde",
+      "body": "module.exports = {\n\t$0\n};\n",
+      "description": "Module exports from Common JS, node syntax at ES6\nส่งออก Module ด้วย CommonJS"
+    },
+    "xabikos.exportNamedVariable": {
+      "prefix": "env",
+      "body": "export const ${1:exportVariable} = ${2:localVariable};\n",
+      "description": "Export named variable in ES6 syntax\nส่งออกตัวแปรแบบ Named Export"
+    },
+    "xabikos.exportNamedFunction": {
+      "prefix": "enf",
+      "body": "export const ${1:functionName} = (${2:params}) => {\n\t$0\n};\n",
+      "description": "Export named function in ES6 syntax\nส่งออก Function แบบ Named Export"
+    },
+    "xabikos.exportDefaultFunction": {
+      "prefix": "edf",
+      "body": "export default function ${1:${TM_FILENAME_BASE}}(${2:params}) {\n\t$0\n};\n",
+      "description": "Export default function in ES6 syntax\nส่งออก Function แบบ Default Export"
+    },
+    "xabikos.exportClass": {
+      "prefix": "ecl",
+      "body": "export default class ${1:className} {\n\t$0\n};\n",
+      "description": "Export default class in ES6 syntax\nส่งออก Class แบบ Default Export"
+    },
+    "xabikos.exportClassExtends": {
+      "prefix": "ece",
+      "body": "export default class ${1:className} extends ${2:baseclassName} {\n\t$0\n};\n",
+      "description": "Export default class which extends a base one in ES6 syntax\nส่งออก Class ที่สืบทอดจาก Base Class"
+    },
+    "xabikos.constructor": {
+      "prefix": "con",
+      "body": "constructor(${1:params}) {\n\t${0}\n}",
+      "description": "Add default constructor in a class in ES6 syntax\nสร้าง Constructor ภายใน Class"
+    },
+    "xabikos.method": {
+      "prefix": "met",
+      "body": "${1:methodName}(${2:params}) {\n\t${0}\n}",
+      "description": "Creates a method inside a class in ES6 syntax\nสร้าง Method ภายใน Class"
+    },
+    "xabikos.propertyGet": {
+      "prefix": "pge",
+      "body": "get ${1:propertyName}() {\n\treturn this.${0};\n}",
+      "description": "Creates a getter property inside a class in ES6 syntax\nสร้าง Getter Property ภายใน Class"
+    },
+    "xabikos.propertyset": {
+      "prefix": "pse",
+      "body": "set ${1:propertyName}(${2:value}) {\n\t${0};\n}",
+      "description": "Creates a setter property inside a class in ES6 syntax\nสร้าง Setter Property ภายใน Class"
+    },
+    "xabikos.forEach": {
+      "prefix": "fre",
+      "body": "${1:array}.forEach(${2:currentItem} => {\n\t${0}\n});",
+      "description": "Creates a forEach statement in ES6 syntax\nวนซ้ำสมาชิกด้วย forEach"
+    },
+    "xabikos.forOf": {
+      "prefix": "fof",
+      "body": "for (const ${1:item} of ${2:object}) {\n\t${0}\n}",
+      "description": "Iterating over property names of iterable objects\nวนซ้ำค่าของ Iterable ด้วย for...of"
+    },
+    "xabikos.forIn": {
+      "prefix": "fin",
+      "body": "for (const ${1:item} in ${2:object}) {\n\t${0}\n}",
+      "description": "Iterating over property values of iterable objects\nวนซ้ำ Property ด้วย for...in"
+    },
+    "xabikos.anonymousFunction": {
+      "prefix": "anfn",
+      "body": "(${1:params}) => {\n\t${2}\n}",
+      "description": "Creates an anonymous function in ES6 syntax\nสร้าง Anonymous Arrow Function"
+    },
+    "xabikos.namedFunction": {
+      "prefix": "nfn",
+      "body": "const ${1:name} = (${2:params}) => {\n\t${3}\n}",
+      "description": "Creates a named function in ES6 syntax\nสร้าง Named Arrow Function"
+    },
+    "xabikos.destructingObject": {
+      "prefix": "dob",
+      "body": "const {${2:propertyName}} = ${1:objectToDestruct};",
+      "description": "Creates and assigns a local variable using object destructing\nแยก Property จาก Object ด้วย Destructuring"
+    },
+    "xabikos.destructingArray": {
+      "prefix": "dar",
+      "body": "const [${2:propertyName}] = ${1:arrayToDestruct};",
+      "description": "Creates and assigns a local variable using array destructing\nแยกค่าใน Array ด้วย Destructuring"
+    },
+    "xabikos.setInterval": {
+      "prefix": "sti",
+      "body": "setInterval(() => {\n\t${2}\n}, ${0:intervalInms});",
+      "description": "Executes the given function at specified intervals in ES6 syntax\nเรียก Function ซ้ำตามช่วงเวลาที่กำหนด"
+    },
+    "xabikos.setTimeOut": {
+      "prefix": "sto",
+      "body": "setTimeout(() => {\n\t${2}\n}, ${1:delayInms});",
+      "description": "Executes the given function after the specified delay in ES6 syntax\nเรียก Function หลังครบเวลาที่กำหนด"
+    },
+    "xabikos.promise": {
+      "prefix": "prom",
+      "body": "return new Promise((resolve, reject) => {\n\t${1}\n});",
+      "description": "Creates and returns a new Promise in the standard ES6 syntax\nสร้างและส่งคืน Promise"
+    },
+    "xabikos.thenCatch": {
+      "prefix": "thenc",
+      "body": ".then((${1:result}) => {\n\t${2}\n}).catch((${3:err}) => {\n\t${4}\n});",
+      "description": "Add the .then and .catch methods to handle promises\nเพิ่ม then และ catch เพื่อจัดการ Promise"
+    },
+    "xabikos.consoleAssert": {
+      "prefix": "cas",
+      "body": "console.assert(${1:expression}, ${2:object});",
+      "description": "If the specified expression is false, the message is written to the console along with a stack trace\nแสดงข้อความเมื่อเงื่อนไขเป็นเท็จ"
+    },
+    "xabikos.consoleClear": {
+      "prefix": "ccl",
+      "body": "console.clear();",
+      "description": "Clears the console\nล้าง Console"
+    },
+    "xabikos.consoleCount": {
+      "prefix": "cco",
+      "body": "console.count(${1:label});",
+      "description": "Writes the number of times that count() has been invoked at the same line and with the same label\nนับจำนวนครั้งที่เรียกใช้คำสั่ง"
+    },
+    "xabikos.consoleDebug": {
+      "prefix": "cdb",
+      "body": "console.debug(${1:object});",
+      "description": "Displays a message in the console\nแสดงข้อความ Debug ใน Console"
+    },
+    "xabikos.consoleDir": {
+      "prefix": "cdi",
+      "body": "console.dir(${1:object});",
+      "description": "Prints a JavaScript representation of the specified object\nแสดงรายละเอียด Object ในรูปแบบโครงสร้าง"
+    },
+    "xabikos.consoleError": {
+      "prefix": "cer",
+      "body": "console.error(${1:object});",
+      "description": "Displays a message in the console and includes a stack trace\nแสดง Error พร้อม Stack Trace"
+    },
+    "xabikos.consoleGroup": {
+      "prefix": "cgr",
+      "body": "console.group('${1:label}');",
+      "description": "Groups and indents following console output\nจัดกลุ่มข้อความใน Console"
+    },
+    "xabikos.consoleGroupEnd": {
+      "prefix": "cge",
+      "body": "console.groupEnd();",
+      "description": "Closes the corresponding console.group()\nปิดกลุ่มข้อความใน Console"
+    },
+    "xabikos.consoleLog": {
+      "prefix": "clg",
+      "body": "console.log(${1:object});",
+      "description": "Displays a message in the console\nแสดงข้อความใน Console"
+    },
+    "xabikos.consoleLogObject": {
+      "prefix": "clo",
+      "body": "console.log('${1:object} :>> ', ${1:object});",
+      "description": "Displays an object in the console with its name\nแสดง Object พร้อมชื่อกำกับใน Console"
+    },
+    "xabikos.consoleTrace": {
+      "prefix": "ctr",
+      "body": "console.trace(${1:object});",
+      "description": "Prints a stack trace from the point where the method was called\nแสดง Stack Trace"
+    },
+    "xabikos.consoleWarn": {
+      "prefix": "cwa",
+      "body": "console.warn(${1:object});",
+      "description": "Displays a warning message in the console\nแสดงคำเตือนใน Console"
+    },
+    "xabikos.consoleInfo": {
+      "prefix": "cin",
+      "body": "console.info(${1:object});",
+      "description": "Displays an information message in the console\nแสดงข้อมูลใน Console"
+    },
+    "xabikos.consoleTable": {
+      "prefix": "clt",
+      "body": "console.table(${1:object});",
+      "description": "Displays tabular data as a table\nแสดงข้อมูลในรูปแบบตาราง"
+    },
+    "xabikos.consoleTime": {
+      "prefix": "cti",
+      "body": "console.time(${1:object});",
+      "description": "Sets the starting point for execution time measurement\nเริ่มจับเวลาการทำงาน"
+    },
+    "xabikos.consoleTimeEnd": {
+      "prefix": "cte",
+      "body": "console.timeEnd(${1:object});",
+      "description": "Sets the end point for execution time measurement\nสิ้นสุดการจับเวลาการทำงาน"
+    },
+    "xabikos.DeclareVariable": {
+      "prefix": "var",
+      "body": "var ${1:variable} = ${2:value};",
+      "description": "Declare a variable\nประกาศตัวแปรด้วย var"
+    }
+  }
+}
